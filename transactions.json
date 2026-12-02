@@ -2163,7 +2163,17 @@
         "CARDNO": "2800729549",
         "HEAD OF THE FAMILY": "Medisetti Srinivasu",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Medisetti Srinivasu",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "02-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2814075392",
@@ -2979,7 +2989,17 @@
         "CARDNO": "2818336694",
         "HEAD OF THE FAMILY": "Karri Sattibabu",
         "UNITS": "1",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Karri Sattibabu",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "02-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 5.0,
+            "Expected(KG)": 5,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2809995010",
@@ -4837,7 +4857,17 @@
         "CARDNO": "2815472273",
         "HEAD OF THE FAMILY": "Lolla Ganga Bhavani",
         "UNITS": "1",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Lolla Ganga Bhavani",
+            "FPS": "0427014",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "02-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 35.0,
+            "Expected(KG)": 5,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2803233734",
