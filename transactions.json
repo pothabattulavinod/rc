@@ -705,7 +705,17 @@
         "CARDNO": "2822035133",
         "HEAD OF THE FAMILY": "Palivela Gangabhavani",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Palivela Manikanta",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "05-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2809292184",
@@ -1741,7 +1751,17 @@
         "CARDNO": "2819112709",
         "HEAD OF THE FAMILY": "Chenuboyina Adilakshmi",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Chenuboyina Kishore",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "05-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2816230664",
