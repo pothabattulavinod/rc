@@ -1593,7 +1593,17 @@
         "CARDNO": "2811510425",
         "HEAD OF THE FAMILY": "Kanukolanu Sandhya Rathnam",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Kanukolanu Srinivas",
+            "FPS": "0444030",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "10-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2808501605",
