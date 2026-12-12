@@ -1657,7 +1657,17 @@
         "CARDNO": "2812858357",
         "HEAD OF THE FAMILY": "Kaanukolana Susila",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Kanukolanu Venkat Rao",
+            "FPS": "0427007",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "11-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2810999155",
