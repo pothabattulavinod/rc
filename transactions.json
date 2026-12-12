@@ -85,7 +85,17 @@
         "CARDNO": "2822189501",
         "HEAD OF THE FAMILY": "Dasari Yamini Lakshmi Prasanna",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Dasari Veera Venkata Ramana",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2822301928",
@@ -193,7 +203,17 @@
         "CARDNO": "2814866444",
         "HEAD OF THE FAMILY": "Mutyala Venkata Lakshmi",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Mutyala Ashok Kumar",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2816685829",
@@ -575,7 +595,17 @@
         "CARDNO": "2809934994",
         "HEAD OF THE FAMILY": "Kondavalasa Dhanalaxmi",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Kondavalasa Srinu",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2804957803",
@@ -867,7 +897,17 @@
         "CARDNO": "2805217947",
         "HEAD OF THE FAMILY": "Adabala Veera Venkata Durga Manikanta",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Adabala Veera Venkata Durga Manikanta",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2810292189",
@@ -889,7 +929,17 @@
         "CARDNO": "2805084629",
         "HEAD OF THE FAMILY": "Yellamilli Kumari",
         "UNITS": "1",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Yellamilli Kumari",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 5.0,
+            "Expected(KG)": 5,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2803199424",
@@ -1435,7 +1485,17 @@
         "CARDNO": "2816133587",
         "HEAD OF THE FAMILY": "Illa Lakshmi",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Illa Lakshmi",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2808657810",
@@ -1733,7 +1793,17 @@
         "CARDNO": "2811514874",
         "HEAD OF THE FAMILY": "Adabala Lachayya",
         "UNITS": "1",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Adabala Lakshmanarao",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 5.0,
+            "Expected(KG)": 5,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2815683210",
@@ -1771,7 +1841,17 @@
         "CARDNO": "2808959340",
         "HEAD OF THE FAMILY": "Battina Durga",
         "UNITS": "5",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Battina Veera Chakram",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 25.0,
+            "Expected(KG)": 25,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2820981804",
@@ -1849,7 +1929,17 @@
         "CARDNO": "2814864326",
         "HEAD OF THE FAMILY": "Dasari Venkatalakshmi",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Dasari Durgaprasad",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2815046633",
@@ -2331,7 +2421,17 @@
         "CARDNO": "2802892428",
         "HEAD OF THE FAMILY": "Nune Madhavi",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Nune Appalakonda",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2809516219",
@@ -2385,7 +2485,17 @@
         "CARDNO": "2816588831",
         "HEAD OF THE FAMILY": "Nune Manga",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Nune Sattibabu",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2816207153",
@@ -2519,7 +2629,17 @@
         "CARDNO": "2810664215",
         "HEAD OF THE FAMILY": "Nune Subbalakshmi",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Nune Ganapathi",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2809492952",
@@ -3111,7 +3231,17 @@
         "CARDNO": "2821870908",
         "HEAD OF THE FAMILY": "Senapathi Anusha",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Senapathi Apparao",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2819134163",
@@ -3489,7 +3619,17 @@
         "CARDNO": "2817074058",
         "HEAD OF THE FAMILY": "Dasari Nagu",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Dasari Veerababu",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2819172695",
@@ -3941,7 +4081,17 @@
         "CARDNO": "2818328814",
         "HEAD OF THE FAMILY": "Surapureddy Nagalakshmi",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Surapureddy Sattibabu",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2802103450",
@@ -4249,7 +4399,17 @@
         "CARDNO": "2806896328",
         "HEAD OF THE FAMILY": "Surapureddy Rajeswari",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Surapureddy Yesu",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2811153003",
@@ -4589,7 +4749,17 @@
         "CARDNO": "2821831305",
         "HEAD OF THE FAMILY": "Senapathi Veera Durga",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Senapathi Rajesh",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2813163390",
@@ -5125,7 +5295,17 @@
         "CARDNO": "2801747801",
         "HEAD OF THE FAMILY": "Medisetty Ammaji",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Medisetti Rajesh",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2809759730",
@@ -5357,7 +5537,17 @@
         "CARDNO": "2815888787",
         "HEAD OF THE FAMILY": "Dwarapureddi Durgadevi",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Dwarapureddi Satish",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2812292553",
@@ -5723,7 +5913,17 @@
         "CARDNO": "2803024206",
         "HEAD OF THE FAMILY": "Bhayya Devi",
         "UNITS": "5",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Bhayya Durgarao",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 25.0,
+            "Expected(KG)": 25,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2809444623",
@@ -5831,7 +6031,17 @@
         "CARDNO": "2818143232",
         "HEAD OF THE FAMILY": "Tamarla Lovamma",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Tamarla Ramakrishna",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2808069579",
@@ -5885,7 +6095,17 @@
         "CARDNO": "2809995010",
         "HEAD OF THE FAMILY": "Aripaka Veera Kumari",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Aripaka Mohan Durga",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2809868245",
@@ -5971,7 +6191,17 @@
         "CARDNO": "2806194421",
         "HEAD OF THE FAMILY": "Mummana Venkatalakshmi",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Mummana Narasimhamurthy",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2817255783",
@@ -6231,7 +6461,17 @@
         "CARDNO": "2820346303",
         "HEAD OF THE FAMILY": "Senapathi Devi Tulasi",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Senapathi Devi Tulasi",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2813456709",
@@ -6307,7 +6547,17 @@
         "CARDNO": "2802518190",
         "HEAD OF THE FAMILY": "Kundhuri Yesamma",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Kundhuri Anandha Rao",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2802353626",
@@ -6361,7 +6611,17 @@
         "CARDNO": "2814099931",
         "HEAD OF THE FAMILY": "Siyyadula Akkayya",
         "UNITS": "1",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Siyyadula Akkayya",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 5.0,
+            "Expected(KG)": 5,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2811878548",
@@ -6479,7 +6739,17 @@
         "CARDNO": "2813624989",
         "HEAD OF THE FAMILY": "Mummana Ramyakrishna",
         "UNITS": "5",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Mummana Durgayya",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 25.0,
+            "Expected(KG)": 25,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2806485415",
@@ -6581,7 +6851,17 @@
         "CARDNO": "2803539478",
         "HEAD OF THE FAMILY": "Mummana Durgadevi",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Mummana Sivaramakrishna",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2803013088",
@@ -6603,7 +6883,17 @@
         "CARDNO": "2803048183",
         "HEAD OF THE FAMILY": "Aripaka Veera Papa",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Aripaka Hema Eswari",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2810365916",
@@ -6851,7 +7141,17 @@
         "CARDNO": "2809408056",
         "HEAD OF THE FAMILY": "Karanam Sivaganga",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Karanam Aakash",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2809149615",
@@ -7105,7 +7405,17 @@
         "CARDNO": "2821870668",
         "HEAD OF THE FAMILY": "Sudikonda Nagamani",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Soodikonda Srinivasu",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2806277722",
@@ -7245,7 +7555,17 @@
         "CARDNO": "2814755757",
         "HEAD OF THE FAMILY": "Nune Satya",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Nune Lakshmi Navyasri",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2813037308",
@@ -7283,7 +7603,17 @@
         "CARDNO": "2818393962",
         "HEAD OF THE FAMILY": "Sheik Munnisha Begam",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Sheik Gopi",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2812978683",
@@ -7487,7 +7817,17 @@
         "CARDNO": "2805569787",
         "HEAD OF THE FAMILY": "Nune Veera Lakshmi",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Nune Veera Lakshmi",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2815793267",
@@ -7643,7 +7983,17 @@
         "CARDNO": "2817019830",
         "HEAD OF THE FAMILY": "Dasari Ammaji",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Dasari Venkatarao",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2807879309",
@@ -8207,7 +8557,17 @@
         "CARDNO": "2804860786",
         "HEAD OF THE FAMILY": "Kunche Durga",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Kunche Durga",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 20,
+            "Status": "Not Done"
+        }
     },
     {
         "CARDNO": "2814507246",
@@ -8283,7 +8643,17 @@
         "CARDNO": "2807737822",
         "HEAD OF THE FAMILY": "Nagamalla Surya Kumari",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Nagamalla Surya Kumari",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2805106337",
@@ -9009,7 +9379,17 @@
         "CARDNO": "2812408192",
         "HEAD OF THE FAMILY": "Senapathi Satyavathi",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Senapathi Kondalarao",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2815056301",
@@ -9399,7 +9779,17 @@
         "CARDNO": "2810671526",
         "HEAD OF THE FAMILY": "Jetti Ammani",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Jetti Aravaraju",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2819203283",
@@ -9619,7 +10009,17 @@
         "CARDNO": "2813801438",
         "HEAD OF THE FAMILY": "Amarapalli Chinna Ratnam",
         "UNITS": "5",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Amarapalli Venkat",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 25.0,
+            "Expected(KG)": 25,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2813221959",
@@ -9797,7 +10197,17 @@
         "CARDNO": "2801908730",
         "HEAD OF THE FAMILY": "Mummana Nagamani",
         "UNITS": "1",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Mummana Nagamani",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 5.0,
+            "Expected(KG)": 5,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2816851051",
@@ -9953,7 +10363,17 @@
         "CARDNO": "2805263786",
         "HEAD OF THE FAMILY": "Bobbara Ammaji",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Bobbara Ammaji",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2804303900",
@@ -10195,13 +10615,33 @@
         "CARDNO": "2817659626",
         "HEAD OF THE FAMILY": "Senapathi Venkata Laxmi",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Senapathi Veerraju",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2817686112",
         "HEAD OF THE FAMILY": "Gonthina Durgamma",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Gonthina Manikanta",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 35.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2804438453",
@@ -10405,7 +10845,17 @@
         "CARDNO": "2816297565",
         "HEAD OF THE FAMILY": "Adabala Posiratnam",
         "UNITS": "5",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Adabala Venkatasatyanarayana",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 25.0,
+            "Expected(KG)": 25,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2810415727",
@@ -10497,7 +10947,17 @@
         "CARDNO": "2820498005",
         "HEAD OF THE FAMILY": "Simbothula Renukeswari",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Simbothula Ganga Bhuvana Sairam",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2815748067",
@@ -10671,7 +11131,17 @@
         "CARDNO": "2800886332",
         "HEAD OF THE FAMILY": "Senapathi Kanakalakshmi Ane Durgamma",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Senapathi Kanakalakshmi Ane Durgamma",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2807146800",
@@ -10827,7 +11297,17 @@
         "CARDNO": "2800103979",
         "HEAD OF THE FAMILY": "Mummana Laxmi",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Mummana Appalaraju",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2804151668",
@@ -10913,7 +11393,17 @@
         "CARDNO": "2821244757",
         "HEAD OF THE FAMILY": "Amarapalli Veera Venkatalakshmi",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Amarapalli Hari Venkat",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2820381484",
@@ -10935,7 +11425,17 @@
         "CARDNO": "2801537792",
         "HEAD OF THE FAMILY": "Bobbara Devi",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Bobbara Maniraju",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2812431547",
@@ -11251,7 +11751,17 @@
         "CARDNO": "2817775885",
         "HEAD OF THE FAMILY": "Saalaapu Veeramani",
         "UNITS": "5",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Saalaapu Pedda Kaapu",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 25.0,
+            "Expected(KG)": 25,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2800497342",
@@ -11485,7 +11995,17 @@
         "CARDNO": "2809827532",
         "HEAD OF THE FAMILY": "Bobbara Lakshmi",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Bobbara Lakshmi",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2803004908",
@@ -11513,7 +12033,17 @@
         "CARDNO": "2815192019",
         "HEAD OF THE FAMILY": "Amarapalli Lakshmi",
         "UNITS": "1",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Amarapalli Lakshmi",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 5.0,
+            "Expected(KG)": 5,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2816505863",
@@ -11551,13 +12081,33 @@
         "CARDNO": "2800398825",
         "HEAD OF THE FAMILY": "Kukkala Lakshmi Nukarathnam",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Kukkala Lakshmi Nukarathnam",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2807421997",
         "HEAD OF THE FAMILY": "Inti Srinivas",
         "UNITS": "1",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Inti Srinivas",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 5.0,
+            "Expected(KG)": 5,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2818007630",
@@ -11627,7 +12177,17 @@
         "CARDNO": "2803001050",
         "HEAD OF THE FAMILY": "Oodi Durgamma",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Oodi Satyanarayana",
+            "FPS": "0428010",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "12-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2803157275",
